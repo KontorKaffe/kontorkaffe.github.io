@@ -1,0 +1,132 @@
+:root{font-family:system-ui,sans-serif;color:#21372a;background:#f4efe5;--green:#20392d;--gold:#bba276;--line:#ddd4c4;--paper:#fffdf8}*{box-sizing:border-box}body{margin:0}main{max-width:620px;margin:auto;padding:20px 16px 48px}header{background:var(--green);color:#fff4db;text-align:center;padding:25px 16px;border-radius:18px;margin-bottom:18px}h1{font-family:Georgia,serif;font-size:34px;margin:0}header p{margin:6px 0 0;font-size:14px;letter-spacing:.06em}h2{font-size:20px;margin:0 0 12px}h3{font-size:16px;margin:0 0 7px}p{line-height:1.5}section,.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}button,input,select{font:inherit}button{min-height:44px;padding:10px 14px;border:1px solid var(--green);border-radius:9px;background:var(--green);color:#fff;cursor:pointer}button.alt{color:var(--green);background:transparent}button.danger{color:#922e25;border-color:#922e25;background:transparent}button:disabled{opacity:.45;cursor:default}input,select{width:100%;border:1px solid #a79d8b;border-radius:8px;padding:10px;background:#fff;color:#20392d}label{display:block;margin:12px 0 5px;font-weight:600}.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.grow{flex:1}.muted{color:#615d53;font-size:14px}.error{color:#922e25;min-height:1.2em}.full{width:100%;margin-top:12px}.menu button{background:#fff;color:#20392d;text-align:left}.menu button[aria-pressed=true]{background:var(--green);color:#fff}.menu small{display:block;margin-top:4px;opacity:.82}.clips{font-weight:bold;letter-spacing:.05em}.tag{font-size:13px;padding:4px 8px;background:#e5e9df;border-radius:8px}.member{border-top:1px solid var(--line);padding:12px 0}.member:first-child{border:0}.print-card{width:85.6mm;height:54mm;flex:0 0 85.6mm;background:#fff;color:#20392d;border:0.25mm solid #20392d;display:flex;align-items:center;justify-content:space-between;padding:4mm;gap:1mm;break-inside:avoid;page-break-inside:avoid}.print-card>div{min-width:0;flex:1}.print-card img{width:34mm;height:34mm;flex:none;image-rendering:pixelated}.print-card h2{font-family:Georgia,serif;font-size:14pt;margin:0 0 2mm}.print-card p{font-size:8pt;margin:1mm 0}.print-card .card-number{font-weight:700;letter-spacing:.05em;margin-top:3mm}.print-card .card-instruction{font-size:7pt}.print-area{display:flex;flex-wrap:wrap;gap:3mm;overflow:auto}.order-status{font-weight:700}.rescan{background:#f1eadb;padding:12px;border-radius:8px}.pickup-edit{display:grid;gap:8px;margin-top:12px}.hidden,[hidden]{display:none!important}@media print{body{background:white}main{max-width:none;padding:0}main>*:not(#printArea){display:none!important}.print-area{width:174.2mm;gap:3mm;margin:0 auto;display:grid!important;grid-template-columns:repeat(2,85.6mm);overflow:visible}@page{size:A4;margin:10mm}}@media(min-width:800px){body.admin main{max-width:900px}.admin-columns{display:grid;grid-template-columns:1fr 1fr;gap:14px}}
+/* Caffè su invito — local typography and assets, no trackers or external fonts. */
+:root{--green:#20392d;--forest:#11281e;--gold:#b59a65;--line:#d9cfbc;--paper:#fffdf8;color:#20392d;background:#f2ede3;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-synthesis:none}
+body{background:radial-gradient(ellipse at 50% 0%,#e6decb 0%,transparent 65%),#f2ede3;min-height:100vh}
+main{padding:18px 14px 40px;max-width:560px}
+header{position:relative;overflow:hidden;background:linear-gradient(145deg,#284936,#122a20);border:1px solid #9c8653;box-shadow:0 8px 24px #1d372218;border-radius:16px;padding:24px 16px 22px;color:#f6ead0}
+header:before{content:"";display:block;width:52px;height:52px;margin:0 auto 12px;background:url('admin/icon.svg') center/contain no-repeat;border:1px solid #b59a65;border-radius:50%}
+header:after{content:"";position:absolute;inset:6px;border:1px solid #b59a6560;border-radius:11px;pointer-events:none}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(33px,8vw,46px);font-weight:normal;letter-spacing:-.04em;line-height:1.03}
+header p{font-size:12px;color:#e8d7b4;letter-spacing:.06em}
+section,.panel{border-radius:12px;box-shadow:0 3px 12px #322c1c08;padding:17px}
+h2{font-size:19px;line-height:1.2}h3{font-size:15px}
+#hello{margin:0;font-family:Georgia,serif;font-size:25px;font-weight:normal}
+.clips{border:1px solid #c8b17b;border-radius:999px;padding:7px 10px;background:#f4ecd9;color:#5c481f;font-size:13px;white-space:nowrap}
+#mode{padding:7px 0 8px;margin:4px 0 9px}
+.menu{gap:8px}
+.menu button{min-height:66px;border:1px solid var(--line);border-radius:10px;padding:12px;font-size:14px;font-weight:700;background:#fffcf5;box-shadow:0 1px 2px #322c1c08}
+.menu button small{font-size:11px;font-weight:400;line-height:1.3}
+.menu button[aria-pressed=true]{border-color:#20392d;background:#20392d;color:#fff4dc}
+button{font-weight:650;line-height:1.25;border-radius:10px;min-height:46px}
+button.full{min-height:50px;box-shadow:0 3px 8px #20392d18}
+button.alt{border-color:#a49470;background:#fffdf8}
+button:focus-visible,input:focus-visible{outline:3px solid #a58a50;outline-offset:3px}
+button:disabled{opacity:.5}
+input{min-height:46px}
+#err:empty{display:none}
+#order:empty{display:none}
+.order-status{border-left:3px solid #b59a65;padding:7px 9px;color:#614e27;background:#f5edda;border-radius:0 5px 5px 0}
+.order-status.accepted,.order-status.ready,.order-status.collected{background:#e7efe5;color:#254b34;border-color:#467452}
+.order-status.rejected,.order-status.cancelled,.order-status.expired,.order-status.no_show{background:#f7e8e2;color:#823629;border-color:#a25548}
+.rescan{font-size:14px;font-weight:600}
+#privacy{margin:14px 3px;padding:0;box-shadow:none;background:transparent;border:0;color:#665e50;font-size:12px;line-height:1.5}
+#privacy summary{cursor:pointer;font-weight:600;padding:8px 0}
+.admin header{padding:18px 14px}.admin header:before{width:40px;height:40px;margin-bottom:8px}
+.admin h1{font-size:34px}.admin .panel h3{font-size:17px}
+.admin .member h3{font-size:15px;margin:0}.admin .member p{margin:5px 0 9px}
+.admin .member button{font-size:12px;min-height:40px;padding:9px}
+.admin #mode{font-weight:650}
+.admin #open:disabled,.admin #busy:disabled,.admin #closed:disabled{opacity:1;background:#ece1c7;color:#20392d;border-color:#b59a65}
+.print-card{background:#20392d;color:#f6ead0;border:0.35mm solid #b59a65;border-radius:2mm;box-shadow:inset 0 0 0 1mm #20392d,inset 0 0 0 1.2mm #b59a65;overflow:hidden;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.print-card h2{font-size:13.5pt;font-weight:normal;color:#f6ead0;letter-spacing:-.35pt;white-space:nowrap}
+.print-card .card-number{color:#e5cc98}
+.print-card img{background:white;border:0.5mm solid white;border-radius:.5mm}
+@media(max-width:360px){main{padding-left:9px;padding-right:9px}section,.panel{padding:12px}.menu button{padding:9px;font-size:13px}}
+@media(min-width:800px){body.admin main{max-width:1000px}.admin-columns{align-items:start;grid-template-columns:1fr 1fr}}
+@media print{body{background:white!important}main{max-width:none;padding:0}.print-card{box-shadow:inset 0 0 0 1mm #20392d,inset 0 0 0 1.2mm #b59a65}}
+
+/* Edizione Firenze — brushed steel, warm brass and racing green. */
+:root{color-scheme:dark;--green:#103125;--forest:#071d15;--gold:#d8b575;--line:#68583b;--paper:#142a20;color:#f7e9ce;background:#081a13}
+body{background:radial-gradient(ellipse at 50% 0%,#244632,transparent 65%),#081a13}
+main{max-width:740px;padding:14px 12px 36px}
+header{padding:22px 14px 0;border-radius:13px;border-color:#997a43;background:linear-gradient(155deg,#1f4030,#081b12 80%);box-shadow:0 12px 35px #0005}
+header:before{width:42px;height:42px;margin-bottom:8px;background-size:contain}
+header:after{inset:5px;border-color:#bfa36c50;z-index:1}
+h1{font-size:clamp(34px,8vw,58px);letter-spacing:-.045em;color:#f5e5c9;text-shadow:0 2px 2px #0007}
+header p{color:#e0c38d;font-family:Georgia,serif;font-style:italic;font-size:clamp(14px,3.5vw,19px);margin:6px 0 12px;letter-spacing:.04em}
+.edition{display:block;color:#d4ba88;font:600 9px/1.4 system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;margin-bottom:12px}
+.hero-art{display:block;width:calc(100% + 28px);max-height:220px;object-fit:cover;object-position:center;margin:0 -14px;border-top:1px solid #b4945e;border-bottom:2px solid #b4945e}
+section,.panel{background:linear-gradient(145deg,#193428,#10241b);border:1px solid #68583b;box-shadow:0 6px 18px #0003;border-radius:12px;color:#f5e6ce}
+h2,h3{color:#f5e6ce}h2{font-family:Georgia,serif;font-weight:normal;font-size:25px}
+#hello{font-size:clamp(24px,5.5vw,34px)}
+.muted,#privacy{color:#c7c2af}
+.clips{background:linear-gradient(115deg,#b58b49,#f5dca3 48%,#c49a55);border-color:#f7d99b;color:#10271e;box-shadow:0 2px 6px #0005}
+#mode{border-bottom:1px solid #88734d;padding:6px 0 10px}
+#mode[data-mode]::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;background:#c5a56a}
+#mode[data-mode=open]::before{background:#9cda8b;box-shadow:0 0 8px #9cda8b66}#mode[data-mode=closed]::before{background:#d69b88}
+.menu{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.menu button{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;min-height:0;padding:5px 5px 9px;background:linear-gradient(155deg,#49372a,#201b16);border:1px solid #9d8150;color:#fff0d6;text-align:center;font:500 16px/1.25 Georgia,serif;box-shadow:0 4px 8px #0003}
+.menu button img{display:block;width:100%;height:clamp(55px,17vw,102px);object-fit:contain;pointer-events:none}
+.menu button small{font:400 11px/1.25 system-ui,sans-serif;opacity:1;color:#ddd0ba;margin:0}
+.menu button[aria-pressed=true]{background:#36513a;border:2px solid #f4d49c;box-shadow:0 0 0 2px #b7985c66,inset 0 0 20px #c6a35f1a;padding:4px 4px 8px}
+.preview .menu button:disabled{opacity:1;cursor:default}
+button{background:linear-gradient(115deg,#b78e4c,#f4d9a1 48%,#cba25d);border:1px solid #e6c17f;color:#10261d;box-shadow:0 3px 8px #0004}
+button.full{min-height:54px;font:600 20px Georgia,serif;border-radius:7px}
+button.alt{color:#e4d8bc;background:#1e3b2c;border-color:#947a50}
+button.danger{color:#ffc4ae;border-color:#ba806d;background:#392820}
+input,select{background:linear-gradient(115deg,#e8dcc8,#f7eedf,#c9bda9);color:#132a20;border-color:#a9997e;color-scheme:light;min-width:0}
+input::placeholder{color:#665b4a}
+.rescan{background:#243c2c;color:#f2dfbc;border:1px solid #6f6345;font-weight:500}
+.error{color:#ffc3ac}.order-status{color:#e9d2a2;background:#2d3926}
+.order-status.accepted,.order-status.ready,.order-status.collected{background:#233e2b;color:#c6e9b7}
+.order-status.rejected,.order-status.cancelled,.order-status.expired,.order-status.no_show{background:#422a25;color:#ffcab8}
+.club-footer{text-align:center;color:#c7a976;font:italic 13px Georgia,serif;letter-spacing:.03em;margin:20px 0 8px}
+.club-footer:before{content:"◆";display:block;font-size:13px;margin-bottom:6px;color:#cfa769}
+.admin main{max-width:1100px}.admin header .hero-art{max-height:110px}.admin .panel{background:#10271d}.admin .member{border-color:#68583b}.admin #open:disabled,.admin #busy:disabled,.admin #closed:disabled{background:#d6b575;color:#142a20}
+.admin .member button{font-size:13px}.admin #login{max-width:520px;margin:16px auto}.admin .panel p{font-size:14px}
+.print-card{background:#122c20;color:#f6e8ca;border:.35mm solid #bc9d63;box-shadow:inset 0 0 0 1mm #122c20,inset 0 0 0 1.2mm #bc9d63}.print-card h2{color:#f6e8ca}.print-card img{width:32mm;height:32mm}
+@media(min-width:540px){.menu{grid-template-columns:repeat(4,minmax(0,1fr))}.menu button{font-size:16px}.menu button img{height:88px}}
+@media(min-width:850px){body:not(.admin) main{max-width:1000px}header .hero-art{max-height:230px}.menu button img{height:110px}.menu button{font-size:19px}.menu button small{font-size:12px}}
+@media(max-width:360px){.menu button{font-size:15px}.menu button small{font-size:10px}section{padding:12px}header{padding-top:16px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+@media print{body{background:white!important;color-scheme:light}main{max-width:none!important;padding:0!important}.print-card{print-color-adjust:exact;-webkit-print-color-adjust:exact}.print-card img{background:white}.club-footer{display:none}}
+
+/* Verde Linea — painted olive-green body, Firenze marble, Rosso button. */
+:root{--green:#4f7939;--forest:#294b27;--gold:#c5c8c3;--line:#b7c5ae;--paper:#fafaf7;color:#202e20;background:#e8ece4;color-scheme:light}
+body{background:radial-gradient(ellipse at 50% 0%,#d3dec9,transparent 75%),#e8ece4}
+header{background:linear-gradient(125deg,#678c48 0%,#4f7939 52%,#365b2c 100%);border:1px solid #8eac78;box-shadow:0 8px 22px #253d2526}
+header:after{border-color:#e4ebdf65}
+header:before{border-color:#e4ebdf}
+h1{color:#fffefa;text-shadow:0 1px 2px #243e24}
+header p,.edition{color:#fffefa}
+.hero-art{border-top:1px solid #d8ded3;border-bottom:3px solid #c4c9c3}
+section,.panel{background:#fafbf8;color:#202e20;border:1px solid #c4cfbf;box-shadow:0 4px 16px #263c2410}
+h2,h3,#hello{color:#294b27}
+.muted,#privacy{color:#4e5b4b}
+.clips{color:#294b27;background:#f9faf7 url('assets/marble.svg') center/cover;border-color:#aeb8aa;box-shadow:0 2px 5px #20351f12}
+#mode{border-color:#b9c5b3}
+#mode[data-mode=open]::before{background:#548632;box-shadow:none}
+#mode[data-mode=busy]::before{background:#b48324}#mode[data-mode=closed]::before{background:#747b71}
+.menu button{color:#21321f;background:#faf9f5 url('assets/marble.svg') center/cover;border:1px solid #c4c9c1;box-shadow:0 3px 6px #22391f12}
+.menu button img{border-radius:5px}
+.menu button small{color:#4f5d4b}
+.menu button[aria-pressed=true]{color:#233d20;background:#e7efde;border:2px solid #4f7939;box-shadow:0 0 0 2px #b5c9a6}
+button{background:linear-gradient(135deg,#5e8543,#436a31);color:white;border:1px solid #476b35;box-shadow:0 2px 6px #263c2420}
+button.full{background:linear-gradient(165deg,#d52728,#b5121d 70%,#a60d16);border:1px solid #9d1218;color:#fff;box-shadow:0 0 0 1px #d0d4cf,0 4px 10px #7a171b22}
+button.alt{color:#294b27;background:#f6f8f3;border-color:#9fae98}
+button.danger{color:#782d29;background:#f8efeb;border-color:#bc9991}
+button:focus-visible,input:focus-visible{outline-color:#3c6a30}
+input,select{background:#fffefa url('assets/marble.svg') center/cover;color:#21321f;border-color:#aeb8aa}
+input::placeholder{color:#596753}
+.rescan{background:#e7efde;color:#263e24;border-color:#c0cfb7}
+.error{color:#a31823}.order-status{color:#664b1e;background:#f3ecda}
+.order-status.accepted,.order-status.ready,.order-status.collected{background:#e3efdf;color:#294b27}
+.order-status.rejected,.order-status.cancelled,.order-status.expired,.order-status.no_show{background:#f6e8e5;color:#832b25}
+.club-footer,.club-footer:before{color:#4b6e39}
+.admin .panel{background:#f6f8f3}.admin .member{border-color:#c3ccbd}.admin #open:disabled,.admin #busy:disabled,.admin #closed:disabled{background:#dbe9d2;color:#294b27;border-color:#8ca77e}
+.print-card{background:#4f7939;color:#fffefa;border:.35mm solid #d3d8ce;box-shadow:inset 0 0 0 1mm #4f7939,inset 0 0 0 1.2mm #e1e6df}
+.print-card h2,.print-card .card-number{color:#fffefa}
+@media print{.print-card{background:#4f7939!important;print-color-adjust:exact;-webkit-print-color-adjust:exact;box-shadow:inset 0 0 0 1mm #4f7939,inset 0 0 0 1.2mm #e1e6df}}
+
+/* Avoid accidental horizontal scrolling on compact phones. */
+main,section,.panel,.grid,.row,.workspace{min-width:0}button,input{max-width:100%}.error{overflow-wrap:anywhere}#err:not(:empty){position:sticky;top:6px;z-index:3;background:#fff5f3;border:1px solid #d9aaa4;padding:10px;border-radius:8px;box-shadow:0 3px 10px #0001}.menu button small{overflow-wrap:anywhere}
