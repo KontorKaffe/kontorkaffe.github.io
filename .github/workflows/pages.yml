@@ -1,0 +1,57 @@
+name: KontorKaffe dedicated Pages
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: kontorkaffe-dedicated-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Require dedicated repository
+        run: |
+          test "${GITHUB_REPOSITORY,,}" = "kontorkaffe/kontorkaffe.github.io"
+          test "$(cat site/kontorkaffe-verify.txt)" = "kontorkaffe-rpoziaylvjhfqitfcbhm-v1"
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Verify exact HTTPS origin and site
+        env:
+          PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
+          PAGES_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          set -eu
+          test "$PAGES_ORIGIN" = "https://kontorkaffe.github.io"
+          test -z "$PAGES_PATH" || test "$PAGES_PATH" = "/"
+          node --input-type=module --check < site/customer.js
+          node --input-type=module --check < site/admin/admin.js
+          node --input-type=module --check < site/common.js
+          mkdir _pages
+          cp -a site/. _pages/
+          touch _pages/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
